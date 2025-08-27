@@ -47,6 +47,18 @@
     border-color: var(--color-gray-200, currentColor);
   }
   
+  /*Tobii mods*/
+    .tobii-zoom{
+      width: 100%;
+  }
+  .tobii__slide figure > img {
+      padding-bottom: 50px;
+  }
+
+  .tobii {
+      background-color: black;
+  }
+  
 }
 
 @layer components{
